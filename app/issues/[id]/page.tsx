@@ -1,0 +1,15 @@
+import { AppShell } from '@/components/app-shell'
+import { IssueDetail } from '@/components/issue-detail'
+
+export default async function IssuePage({
+  params,
+}: {
+  params: Promise<{ id: string }>
+}) {
+  const { id } = await params
+  return (
+    <AppShell>
+      <IssueDetail issueId={id} />
+    </AppShell>
+  )
+}
